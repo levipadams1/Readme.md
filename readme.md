@@ -1,4 +1,4 @@
-# Readme.md
+# readme.md
 # ServiceNow Incident Management Lab
 
 ## Overview
